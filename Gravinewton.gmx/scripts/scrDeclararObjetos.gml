@@ -1,0 +1,14 @@
+objeto[0] = objBloco
+objeto[1] = objParede
+objeto[2] = objEspinho
+objeto[3] = objBlocoInstavel
+objeto[4] = objBomba
+objeto[5] = objBotao
+objeto[6] = objBlocoExplosivo
+objeto[7] = objDirecionador
+objeto[8] = objEsteira
+objeto[9] = objRampaMovel
+objeto[10] = objGel
+objeto[11] = objAntiGraviton
+objeto[12] = objGravnewton
+objeto[13] = objSaida

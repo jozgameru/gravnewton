@@ -1,0 +1,5 @@
+nome = string(argument1)
+quantidade = ini_read_real("quantidade",nome, 0)
+for (i = 0; i < quantidade; i += 1)
+    with(instance_create(ini_read_real(nome,"x" + string(i), 0),ini_read_real(nome,"y" + string(i), 0),argument0))
+        image_angle = ini_read_real(other.nome,"a" + string(other.i), 0)

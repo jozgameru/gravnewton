@@ -1,0 +1,5 @@
+ini_open("save.sav")
+for(i = 0; i < 12; i +=1)
+    ini_write_real("save","rank" + string(i),global.rankFase[i])
+ini_write_real("save","fa",global.faseConcluidaAtual)
+ini_close()
